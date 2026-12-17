@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اعزفي يا ملك 🎸</title>
+<meta name="claude:search" content="جيتار تفاعلي بالعربي: تسحب إصبعك على الأوتار فيطلع صوت جيتار حقيقي وتظهر كلمات حب طايرة. فيه أربع أكوردات وزر عزف تلقائي. شكله زي هدية رومانسية أو لعبة موسيقى.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>اعزفي يا ملك 🎸</h1>
+  <p class="hint">اسحبي صباعك على الأوتار 👆</p>
+  <div class="stage" id="stage">
+    <svg class="g" id="gt" viewBox="0 0 300 560" aria-label="جيتار">
+      <defs>
+        <linearGradient id="wd" x1="0" x2="1"><stop offset="0" stop-color="#b9651f"/><stop offset=".5" stop-color="#e3a24a"/><stop offset="1" stop-color="#a65a1a"/></linearGradient>
+        <linearGradient id="nk" x1="0" x2="1"><stop offset="0" stop-color="#2b190d"/><stop offset=".5" stop-color="#4a2d18"/><stop offset="1" stop-color="#2b190d"/></linearGradient>
+      </defs>
+      <path d="M118 0H182L188 62H112Z" fill="#2c1a0e"/>
+      <g fill="#d9d9d9" stroke="#888" stroke-width=".8"><circle cx="106" cy="14" r="5"/><circle cx="106" cy="31" r="5"/><circle cx="106" cy="48" r="5"/><circle cx="194" cy="14" r="5"/><circle cx="194" cy="31" r="5"/><circle cx="194" cy="48" r="5"/></g>
+      <path d="M121 60H179L184 262H116Z" fill="url(#nk)"/>
+      <g stroke="#cfcfcf" stroke-width="1.4"><path d="M121 62H179"/><path d="M120 100H180"/><path d="M119 138H181"/><path d="M118 174H182"/><path d="M117 208H183"/><path d="M116 240H184"/></g>
+      <g fill="#e8e0d0"><circle cx="150" cy="119" r="3"/><circle cx="150" cy="156" r="3"/><circle cx="150" cy="191" r="3"/></g>
+      <path d="M150 250C205 250 225 285 215 315C205 340 215 355 235 375C265 410 255 480 200 505C170 518 130 518 100 505C45 480 35 410 65 375C85 355 95 340 85 315C75 285 95 250 150 250Z" fill="url(#wd)" stroke="#5a2d0c" stroke-width="3"/>
+      <circle cx="150" cy="345" r="27" fill="#1d0f06" stroke="#5a2d0c" stroke-width="4"/>
+      <circle cx="150" cy="345" r="34" fill="none" stroke="#3b2314" stroke-width="2"/>
+      <rect x="104" y="452" width="92" height="14" rx="4" fill="#2b190d"/>
+      <g id="strs"></g>
+    </svg>
+    <div class="words" id="words"></div>
+  </div>
+  <div class="row" id="chords"></div>
+  <button class="auto" id="auto">🎵 عزف تلقائي</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
